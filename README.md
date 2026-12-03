@@ -64,7 +64,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 ### Languages & Usage
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YBouzaiene&layout=compact&langs_count=10&hide_border=true&theme=default" alt="Language Usage" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YBouzaiene&layout=compact&langs_count=8&hide_border=true&theme=default" alt="Language Usage" width="48%" />
 </div>
 
 ---
@@ -72,8 +72,8 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YBouzaiene&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YBouzaiene&layout=compact&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=YBouzaiene&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YBouzaiene&hide_border=true&theme=default" alt="GitHub Streak" width="48%" />
 </div>
 
 ---
