@@ -41,7 +41,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 
 #### **Core Software Engineering & System Architecture**
 * **Languages:** C, C++, Java, Python, Go
-* **Testing & Quality Assurance:** JUnit, PyTest, GoogleTest, CI/CD Pipelines, TDD
+* **Testing & Quality Assurance:** JUnit, PyTest, CI/CD Pipelines.
 * **Software Design:** Object-Oriented Design, Design Patterns, SOLID Principles, System Architecture
 
 #### **Artificial Intelligence & Data Science**
