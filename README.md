@@ -73,7 +73,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YBouzaiene&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=YBouzaiene&layout=compact&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YBouzaiene&layout=compact&hide_border=true" alt="Top Languages" width="48%" />
 </div>
 
 ---
