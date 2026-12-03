@@ -28,7 +28,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
   *University of Passau (Germany) & ENSI (Tunisia — French Academic System)* | Current
   - Pursuing a cross-cultural dual-system curriculum bridging rigorous French-system engineering training with German research-oriented Master's studies in *Informatik*.
   - Ranked **12 / 203** at ENSI (*National School of Computer Sciences*, ranked #1 CS school in Africa).
-  - Selected for the prestigious double-degree exchange program with the University of Passau.
+  - Selected for the prestigious double-degree exchange program; deliberately chose the **University of Passau** over renowned French *Grandes Écoles* options (such as *Télécom SudParis* and *École Centrale de Lyon*) to experience the internationally recognized German academic and research system.
 
 - **Pre-Engineering Diploma (Classes Préparatoires — Maths & Physics / MP, French System)**  
   *Preparatory Institute for Engineering Studies (Tunisia)*
