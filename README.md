@@ -17,6 +17,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 
 -  **Core Approach:** I prioritize mathematical precision, clean design patterns, and deep fundamental understanding over superficial implementations.
 -  **Academic Journey:** Top percentile graduate through rigorous preparatory studies (Math/Physics) and premier engineering education in North Africa.
+-  **Currently Exploring:** Quantum Computing, my main area of interest right now.
 -  **Based in:** Passau, Germany.
 
 ---
@@ -43,6 +44,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 * **Languages:** C, C++, Java, Python, Go
 * **Testing & Quality Assurance:** JUnit, PyTest, CI/CD Pipelines.
 * **Software Design:** Object-Oriented Design, Design Patterns, SOLID Principles, System Architecture
+* **Software Architecture:** From container-based architectures and ORM persistence (Hibernate) up to distributed microservice systems
 
 #### **Artificial Intelligence & Data Science**
 * **Frameworks & Libraries:** PyTorch, TensorFlow, Scikit-Learn, NumPy, Pandas
@@ -51,6 +53,11 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 #### **Embedded & Systems Engineering**
 * **Systems Programming:** Low-Level C/C++, Linux Kernel Basics, RTOS Concepts
 * **Embedded Concepts:** Hardware-Software Co-Design, Microcontrollers, Memory Management, Embedded AI
+
+#### **Parallel Computing, Compilers & Theory**
+* **Parallel Programming:** Practical Parallel Programming with Open MPI
+* **Compiler Construction:** Deep knowledge of compiler construction and formal language theory (Chomsky hierarchy)
+* **Quantum Computing:** Current primary area of interest
 
 ---
 
