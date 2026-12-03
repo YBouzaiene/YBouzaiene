@@ -24,16 +24,17 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 
 ### Academic Excellence
 
-- **M.Sc. & Engineering Degree in Computer Science (Double Degree)**  
-  *University of Passau (Germany) & ENSI (Tunisia)* | Current
+- **M.Sc. in Computer Science (Informatik — German System) & National Engineering Degree in Computer Science (French System) — Double Degree**  
+  *University of Passau (Germany) & ENSI (Tunisia — French Academic System)* | Current
+  - Pursuing a cross-cultural dual-system curriculum bridging rigorous French-system engineering training with German research-oriented Master's studies in *Informatik*.
   - Ranked **12 / 203** at ENSI (*National School of Computer Sciences*, ranked #1 CS school in Africa).
   - Selected for the prestigious double-degree exchange program with the University of Passau.
 
-- **Pre-Engineering Diploma (Maths & Physics / MP)**  
-  *Preparatory Institute for Engineering Studies*
-  - Ranked **45 / 1,012** nationwide in the competitive entrance national exam.
+- **Pre-Engineering Diploma (Classes Préparatoires — Maths & Physics / MP, French System)**  
+  *Preparatory Institute for Engineering Studies (Tunisia)*
+  - Ranked **45 / 1,012** nationwide in the competitive national engineering entrance exam (*Concours National*).
 
-- **High School Baccalaureate (Technical Sciences)**  
+- **High School Baccalaureate (Technical Sciences — French System)**  
   - Score: **16.87 / 20.00** *(German Grade Equivalent: **1.3** — Sehr gut)*
 
 ---
