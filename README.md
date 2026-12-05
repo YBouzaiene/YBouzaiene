@@ -13,7 +13,7 @@
 
 ### About Me
 
-I am a Software and AI Engineer with a strong mathematical foundation and a deep curiosity for how complex systems work under the hood. Currently pursuing a **Double Degree**: M.Sc. in Computer Science at the **University of Passau (Germany)** alongside an Engineering Degree in Computer Science from **ENSI (Tunisia)**.
+I am a Software and AI Engineer with a strong mathematical foundation and a deep curiosity for how complex systems work under the hood. Currently pursuing a **Double Degree**: M.Sc. in Computer Science at the **University of Passau (Germany)** alongside an Engineering Degree in Computer Science from **ENSI (Tunisia)**(National School of Computer Sciences, ranked #1 CS school in Africa)..
 
 - **Core Approach:** I prioritize mathematical precision, clean design patterns, and deep fundamental understanding over superficial implementations.
 - **Academic Journey:** Top percentile graduate through rigorous preparatory studies (Math/Physics) and premier engineering education in North Africa.
