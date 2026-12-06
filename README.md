@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yassine Bouzaiene 👋
+# Hi, I'm Yassine Bouzaiene !!!
 
 **Software & AI Engineer | Double Degree Candidate at University of Passau**  
 *Passionate about Applied Mathematics, Algorithm Rigor, and Intelligent Systems*
@@ -39,7 +39,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 
 ---
 
-### 🛠 Technical Arsenal
+###  Technical Arsenal
 
 #### **Core Software Engineering & System Architecture**
 * **Languages:** C, C++, Java, Python, Go
