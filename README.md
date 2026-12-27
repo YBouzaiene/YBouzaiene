@@ -31,6 +31,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 | Project | What it does | Stack |
 |---|---|---|
 | [budgeted-subagents](https://github.com/YBouzaiene/budgeted-subagents) | Investigator, implementer and reviewer sub-agents under one shared budget, with an A/B study | Python, LLM |
+| [chocopy-compiler](https://github.com/YBouzaiene/chocopy-compiler) | ChocoPy compiler written from scratch: parser, type checker and RISC-V code generation | Java, RISC-V |
 | [agent-core](https://github.com/YBouzaiene/agent-core) | Coding agent with permission-checked tools and review, repair and TDD modes | Python |
 | [Software-Analysis-Projects](https://github.com/YBouzaiene/Software-Analysis-Projects) | Sign analysis, backward slicing and readability classification for Java | Java, ASM, Weka |
 | [Formal-verification-toolkit](https://github.com/YBouzaiene/Formal-verification-toolkit) | CTL model checker that also explores B machines | Java, Maven |
