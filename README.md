@@ -1,84 +1,41 @@
 <div align="center">
 
-# Hi, I'm Yassine Bouzaiene !!!
+# Hi, I'm Yassine Bouzaiene
 
-**Software & AI Engineer | Double Degree Candidate at University of Passau**  
-*Passionate about Applied Mathematics, Algorithm Rigor, and Intelligent Systems*
+**M.Sc. student in Computer Science at the University of Passau (Erasmus+) · Computer Science Engineering degree at ENSI**
 
-📧 [yassine.bouzaiene@ensi-uma.tn](mailto:yassine.bouzaiene@ensi-uma.tn) • [bouzai02@ads.uni-passau.de](mailto:bouzai02@ads.uni-passau.de)
+Software, Embedded & AI
 
 </div>
 
 ---
 
-### About Me
+I am doing a double degree between ENSI (Tunisia, French system) and the University of Passau (Germany). I am based in Germany and currently exploring quantum computing.
 
-I am a Software and AI Engineer with a strong mathematical foundation and a deep curiosity for how complex systems work under the hood. Currently pursuing a **Double Degree**: M.Sc. in Computer Science at the **University of Passau (Germany)** alongside an Engineering Degree in Computer Science from **ENSI (Tunisia)**(National School of Computer Sciences, ranked #1 CS school in Africa)..
+## Featured projects
 
-- **Core Approach:** I prioritize mathematical precision, clean design patterns, and deep fundamental understanding over superficial implementations.
-- **Academic Journey:** Top percentile graduate through rigorous preparatory studies (Math/Physics) and premier engineering education in North Africa.
-- **Currently Exploring:** Quantum Computing, my main area of interest right now.
-- **Based in:** Passau, Germany.
+- **[budgeted-subagents](https://github.com/YBouzaiene/budgeted-subagents)**: budgeted sub-agents for a coding agent, with a controlled A/B study on a local LLM.
+- **[agent-core](https://github.com/YBouzaiene/agent-core)**: a command-line coding agent with permission-checked tools and review, repair and TDD modes.
+- **[agentic-quality-playbook](https://github.com/YBouzaiene/agentic-quality-playbook)**: eight practices, templates and Git hooks for keeping quality high with coding agents.
+- **[Formal-verification-toolkit](https://github.com/YBouzaiene/Formal-verification-toolkit)**: a CTL model checker in Java that also explores B machines.
+- **[search-based-test-prioritisation](https://github.com/YBouzaiene/search-based-test-prioritisation)**: meta-heuristic search for better regression test orders.
+- **[Software-Analysis-Projects](https://github.com/YBouzaiene/Software-Analysis-Projects)**: sign analysis, program slicing and readability classification for Java.
+- **[BookWise](https://github.com/YBouzaiene/BookWise)**: from AspectJ and JDBC to Hibernate, Spring Boot and Docker.
+- **[Edge-AI ECG Monitoring](https://github.com/YBouzaiene/Edge-AI-Powered-ECG-Monitoring-System)**: team prototype with DSP filtering and a CNN heartbeat classifier.
 
----
+## Skills used in these projects
 
-### Academic Excellence
+| Area | Tools and topics |
+|---|---|
+| Languages | Python, Java, C++ |
+| AI | Coding agents, LLM tool use, CNNs with TensorFlow/Keras, Weka |
+| Analysis and verification | Abstract interpretation, program slicing, CTL model checking, B method |
+| Testing and quality | pytest, JUnit, mutation testing with PIT, coverage, CI |
+| Back end | Spring Boot, Hibernate, JDBC, FastAPI, Flask, Docker |
+| Embedded | DSP filtering, sensor signal processing |
 
-- **M.Sc. in Computer Science (Informatik — German System) & National Engineering Degree in Computer Science (French System) — Double Degree**  
-  *University of Passau (Germany) & ENSI (Tunisia — French Academic System)* | Current
-  - Pursuing a cross-cultural dual-system curriculum bridging rigorous French-system engineering training with German research-oriented Master's studies in *Informatik*.
-  - Ranked **12 / 203** at ENSI (*National School of Computer Sciences*, ranked #1 CS school in Africa).
-  - Selected for the prestigious double-degree exchange program; deliberately chose the **University of Passau** over renowned French *Grandes Écoles* options (such as *Télécom SudParis* and *École Centrale de Lyon*) to experience the internationally recognized German academic and research system.
+## Education
 
-- **Pre-Engineering Diploma (Classes Préparatoires — Maths & Physics / MP, French System)**  
-  *Preparatory Institute for Engineering Studies (Tunisia)*
-  - Ranked **45 / 1,012** nationwide in the competitive national engineering entrance exam (*Concours National*).
-
-- **High School Baccalaureate (Technical Sciences — French System)**  
-  - Score: **16.87 / 20.00** *(German Grade Equivalent: **1.3** — Sehr gut)*
-
----
-
-###  Technical Arsenal
-
-#### **Core Software Engineering & System Architecture**
-* **Languages:** C, C++, Java, Python, Go
-* **Testing & Quality Assurance:** JUnit, PyTest, CI/CD Pipelines.
-* **Software Design:** Object-Oriented Design, Design Patterns, SOLID Principles, System Architecture
-* **Software Architecture:** From container-based architectures and ORM persistence (Hibernate) up to distributed microservice systems
-
-#### **Artificial Intelligence & Data Science**
-* **Frameworks & Libraries:** PyTorch, TensorFlow, Scikit-Learn, NumPy, Pandas
-* **Specializations:** Machine Learning, Deep Learning, Mathematical Optimization, Computer Vision
-
-#### **Embedded & Systems Engineering**
-* **Systems Programming:** Low-Level C/C++, Linux Kernel Basics, RTOS Concepts
-* **Embedded Concepts:** Hardware-Software Co-Design, Microcontrollers, Memory Management, Embedded AI
-
-#### **Parallel Computing, Compilers & Theory**
-* **Parallel Programming:** Practical Parallel Programming with Open MPI
-* **Compiler Construction:** Deep knowledge of compiler construction and formal language theory (Chomsky hierarchy)
-* **Quantum Computing:** Current primary area of interest
-
----
-
-### Languages & Usage
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YBouzaiene&layout=compact&langs_count=8&hide_border=true&theme=default" alt="Language Usage" width="48%" />
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=YBouzaiene&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YBouzaiene&hide_border=true&theme=default" alt="GitHub Streak" width="48%" />
-</div>
-
----
-
-<div align="center">
-  <i>"Rigorous math builds robust software."</i>
-</div>
+- **M.Sc. Computer Science**, University of Passau, and **National Engineering Degree in Computer Science**, ENSI (double degree, current). Ranked 12 / 203 at ENSI.
+- **Preparatory classes, Maths and Physics**. Ranked 45 / 1,012 in the national engineering entrance exam.
+- **Baccalaureate, Technical Sciences**: 16.87 / 20.
