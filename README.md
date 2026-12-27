@@ -22,6 +22,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 - **Core Approach:** I prioritize mathematical precision, clean design patterns, and deep fundamental understanding over superficial implementations.
 - **Academic Journey:** Top percentile graduate through rigorous preparatory studies (Math/Physics) and premier engineering education in North Africa.
 - **Currently Exploring:** Quantum Computing, my main area of interest right now.
+- **Age:** 24
 - **Based in:** Passau, Germany.
 
 ---
