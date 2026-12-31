@@ -35,6 +35,7 @@ I am a Software and AI Engineer with a strong mathematical foundation and a deep
 | [chocopy-compiler](https://github.com/YBouzaiene/chocopy-compiler) | ChocoPy compiler written from scratch: parser, type checker and RISC-V code generation | Java, RISC-V |
 | [interbank-contagion-mc](https://github.com/YBouzaiene/interbank-contagion-mc) | Monte Carlo analysis of systemic risk in an interbank network with Eisenberg-Noe clearing (in progress) | Python, C++ |
 | [clean-java-with-ai](https://github.com/YBouzaiene/clean-java-with-ai) | Unofficial course on writing clean Java together with AI: 12 slide lessons and 39 prompts | Java, Claude Code |
+| [java-algorithms](https://github.com/YBouzaiene/java-algorithms) | Search algorithms in Java explained simply, with Maze Lab, an app that shows how they work and runs in the browser | Java, Swing |
 | [agent-core](https://github.com/YBouzaiene/agent-core) | Coding agent with permission-checked tools and review, repair and TDD modes | Python |
 | [Software-Analysis-Projects](https://github.com/YBouzaiene/Software-Analysis-Projects) | Sign analysis, backward slicing and readability classification for Java | Java, ASM, Weka |
 | [Formal-verification-toolkit](https://github.com/YBouzaiene/Formal-verification-toolkit) | CTL model checker that also explores B machines | Java, Maven |
